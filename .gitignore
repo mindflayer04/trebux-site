@@ -1,0 +1,5 @@
+# Internal files: never publish these
+*.pdf
+AGENTS.md
+parked/
+.DS_Store

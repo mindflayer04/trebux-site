@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Know what’s breakable before attackers do</title>
+  <meta name="description" content="AI agents attack your apps. You get proven vulnerabilities and how to fix them.">
+  <meta name="theme-color" content="#0b1437">
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <a class="wordmark" href="#main" data-brand></a>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="hero">
+      <canvas class="scene" aria-hidden="true"></canvas>
+      <div class="hero-text">
+        <h1>Know what’s breakable before attackers do.</h1>
+        <p class="lede">AI agents attack your apps. You get proven vulnerabilities and how to fix them.</p>
+        <p class="actions">
+          <a class="button" data-book href="#book">Book a pentest</a>
+          <a class="link" href="#how-it-works">See how it works</a>
+        </p>
+        <p class="note">Your first report is on us.</p>
+      </div>
+      <p class="verdict" aria-hidden="true">
+        <span>Proven.</span>
+        <span>Fixed.</span>
+        <span>Retested.</span>
+      </p>
+    </section>
+
+    <section class="proven" id="proven">
+      <div class="proven-stage">
+        <canvas class="scene" aria-hidden="true"></canvas>
+        <div class="proven-head">
+          <h2>Verified findings attackers could actually exploit.</h2>
+          <p>If we can’t exploit it, we don’t report it.</p>
+        </div>
+        <div class="field">
+          <p class="mark">Read another customer’s invoices</p>
+          <p class="mark">Reached internal cloud credentials</p>
+          <p class="mark">Made the chatbot leak private data</p>
+        </div>
+        <ol class="steps">
+          <li>
+            <h3>We attack everything</h3>
+            <p>Your web app, your APIs, your AI chatbot, your cloud, your network.</p>
+          </li>
+          <li>
+            <h3>We test every weakness</h3>
+            <p>Agents try to exploit each one. If nothing gives, it never reaches you.</p>
+          </li>
+          <li>
+            <h3>You get the ones that broke</h3>
+            <p>Each comes with the evidence, so the work starts at the fix. <small>Findings shown are examples.</small></p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="how" id="how-it-works">
+      <canvas class="scene" aria-hidden="true"></canvas>
+      <h2>How it works</h2>
+      <ol class="stages">
+        <li>
+          <h3>Authorize</h3>
+          <p>You sign off the scope. We test nothing outside it.</p>
+        </li>
+        <li>
+          <h3>Discover</h3>
+          <p>Agents map your apps, APIs, logins and everything you expose to the internet.</p>
+        </li>
+        <li>
+          <h3>Attack</h3>
+          <p>They chain weaknesses together the way a real attacker would, using non-destructive methods.</p>
+        </li>
+        <li>
+          <h3>Prove</h3>
+          <p>Experts verify what worked and attach the evidence to reproduce it.</p>
+        </li>
+        <li>
+          <h3>Fix and retest</h3>
+          <p>We help you close it, then run the same attack again to show it no longer works.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="offer" id="offer">
+      <div class="offer-stage">
+        <canvas class="scene" aria-hidden="true"></canvas>
+        <div class="offer-head">
+          <h2>Your first report is on us.</h2>
+          <p class="lead">Here’s what you get.</p>
+        </div>
+        <div class="offer-body">
+          <ul class="gets">
+            <li>
+              <h3>Critical and high severity bugs</h3>
+              <p>The ones that do real damage, each proven with evidence.</p>
+            </li>
+            <li>
+              <h3>Instructions to fix them</h3>
+              <p>Clear steps for every bug in the report.</p>
+            </li>
+            <li>
+              <h3>A retest on your next release</h3>
+              <p>We run the same attacks again to confirm the fixes hold.</p>
+            </li>
+            <li>
+              <h3>Optional continuous testing</h3>
+              <p>We keep testing as your app changes.</p>
+            </li>
+          </ul>
+          <figure class="sheet" aria-label="An example page from a report">
+            <figcaption>Pentest report</figcaption>
+            <div class="entry critical">
+              <h4>Critical</h4>
+              <p>Anyone can open another customer’s invoices.</p>
+            </div>
+            <div class="entry">
+              <h4>How to fix it</h4>
+              <p>Check who owns an invoice before showing it.</p>
+            </div>
+            <div class="entry fixed">
+              <h4>Fixed</h4>
+              <p>We tried the same attack again. It no longer works.</p>
+            </div>
+            <div class="entry">
+              <h4>Still testing</h4>
+              <p>Nothing new found since the fix.</p>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="book" id="book">
+      <canvas class="scene" aria-hidden="true"></canvas>
+      <div class="book-text">
+        <h2>Find vulnerabilities before attackers do.</h2>
+        <p class="lede">Cost-effective pentesting, with proof behind every finding.</p>
+        <p class="actions"><a class="button" data-book href="#book">Book a pentest</a></p>
+        <p class="note">We only test what you own and sign off.</p>
+      </div>
+      <footer><span data-brand></span></footer>
+    </section>
+  </main>
+</body>
+</html>
